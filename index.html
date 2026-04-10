@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sania Parveen | Personal Portfolio</title>
+    <meta name="description" content="Personal portfolio website showcasing skills, projects, and contact information.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <nav class="nav-container">
+            <a href="#home" class="logo">Sania.<span>dev</span></a>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#resume" class="nav-link">Resume</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero section-spacing">
+            <div class="hero-content">
+                <p class="greeting">Hello, I'm</p>
+                <h1 class="name">Sania Parveen</h1>
+                <h2 class="title">Computer Science Student</h2>
+                <p class="bio">I have a strong interest in AI-ML and Web Development, and I'm passionate about problem-solving software development.</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <div class="glass-blob"></div>
+                <!-- Real Profile Picture -->
+                <img src="ssp.jpeg" alt="Profile" class="hero-img" id="profile-img"
+                    onerror="this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMzAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjMmExYjM4Ii8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjI0IiBmaWxsPSIjYWFhIiBkeT0iLjNlbSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UGxhY2Vob2xkZXI8L3RleHQ+PC9zdmc+'">
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section-spacing">
+            <div class="section-heading">
+                <h2>About <span>Me</span></h2>
+                <div class="underline"></div>
+            </div>
+            <article class="about-container glass">
+                <div class="about-text">
+                    <p>Computer Science student with strong interest in AI-ML and web Development. Experienced in building academic and project-based applications using Python and modern web technologies.</p>
+                    <p>Passionate about problem solving software development. Strong academic background with research exposure and participation in SIH and college-level hackathons.</p>
+                </div>
+                <div class="skills-wrapper">
+                    <h3>Technical Skills</h3>
+                    <div class="skills-grid">
+                        <div class="skill-tag">Python</div>
+                        <div class="skill-tag">C / C++</div>
+                        <div class="skill-tag">Java</div>
+                        <div class="skill-tag">HTML / CSS</div>
+                        <div class="skill-tag">JavaScript</div>
+                        <div class="skill-tag">Django</div>
+                        <div class="skill-tag">SQL</div>
+                        <div class="skill-tag">NumPy / Pandas</div>
+                        <div class="skill-tag">Matplotlib</div>
+                        <div class="skill-tag">Git & GitHub</div>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <!-- Resume Section (Education, Achievements, etc) -->
+        <section id="resume" class="resume section-spacing">
+            <div class="section-heading">
+                <h2>My <span>Journey</span></h2>
+                <div class="underline"></div>
+            </div>
+            
+            <div class="resume-grid">
+                <!-- Education Info -->
+                <div class="resume-column">
+                    <h3>Education</h3>
+                    <div class="timeline">
+                        <div class="timeline-item glass hover-fx">
+                            <h4>JIS College of Engineering</h4>
+                            <p class="timeline-date">2023 - 2027</p>
+                            <p>Computer Science and Engineering | CGPA: 8.8</p>
+                        </div>
+                        <div class="timeline-item glass hover-fx">
+                            <h4>Lowada High School (H.S)</h4>
+                            <p class="timeline-date">2021 - 2023</p>
+                            <p>Higher Secondary | 82%</p>
+                        </div>
+                        <div class="timeline-item glass hover-fx">
+                            <h4>Lowada Balika Vidyalaya</h4>
+                            <p class="timeline-date">2021</p>
+                            <p>Secondary (10th) | 92%</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Languages & Certifications -->
+                <div class="resume-column">
+                    <h3>Experience & Extras</h3>
+                    <div class="timeline">
+                        <div class="timeline-item glass hover-fx">
+                            <h4>Certifications</h4>
+                            <ul class="bullet-list">
+                                <li>ServiceNow Global Certification Training (ongoing)</li>
+                                <li>ML Internship - Euphoria GENX</li>
+                                <li>Programming in Java (90%) - NPTEL</li>
+                                <li>Django Training - Ardent</li>
+                                <li>Data Analytics - Euphoria GenX</li>
+                            </ul>
+                        </div>
+                        <div class="timeline-item glass hover-fx">
+                            <h4>Research & Publications</h4>
+                            <ul class="bullet-list">
+                                <li><strong>Scopus:</strong> Fire Fighting Drones IEEE Publication (physics)</li>
+                                <li><strong>Patents:</strong> 2 Published Patents | Multiple ongoing</li>
+                                <li><strong>IGI GLOBAL BOOK:</strong> AI-Driven Early Detection of student Mental Health</li>
+                            </ul>
+                        </div>
+                        <div class="timeline-item glass hover-fx">
+                            <h4>Achievements</h4>
+                            <ul class="bullet-list">
+                                <li>Paper poster presentation competition - 2nd position</li>
+                                <li>Ghost OPS (HACKATHON) - FINALIST</li>
+                                <li>IIT BOMBAY E-CELL challenge - Finalist (2024)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section-spacing">
+            <div class="section-heading">
+                <h2>Featured <span>Projects</span></h2>
+                <div class="underline"></div>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <article class="project-card glass hover-fx">
+                    <div class="project-img-container">
+                        <div class="project-placeholder">ML</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Student Pass/Fail Prediction System</h3>
+                        <p>Built supervised ml model for academic performance prediction. Performed data preprocessing and model evaluation.</p>
+                        <div class="tech-stack">
+                            <span>Python</span><span>ML Libraries</span>
+                        </div>
+                        <a href="https://github.com/sania1006" target="_blank" class="btn btn-sm">View Source</a>
+                    </div>
+                </article>
+                <!-- Project 2 -->
+                <article class="project-card glass hover-fx">
+                    <div class="project-img-container">
+                        <div class="project-placeholder">Data</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Crop Prediction System</h3>
+                        <p>Developed predictive model using environmental data. Applied data analytics for decision support.</p>
+                        <div class="tech-stack">
+                            <span>Python</span><span>Data Analytics</span>
+                        </div>
+                        <a href="https://github.com/sania1006" target="_blank" class="btn btn-sm">View Source</a>
+                    </div>
+                </article>
+                <!-- Project 3 -->
+                <article class="project-card glass hover-fx">
+                    <div class="project-img-container">
+                        <div class="project-placeholder">Edu</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>SHIKSHA SAHAYAK Platform</h3>
+                        <p>Developed web-based learning platform. Built responsive interface using modern web technologies.</p>
+                        <div class="tech-stack">
+                            <span>Django</span><span>HTML/CSS/JS</span>
+                        </div>
+                        <a href="https://github.com/sania1006" target="_blank" class="btn btn-sm">View Source</a>
+                    </div>
+                </article>
+                <!-- Project 4 -->
+                <article class="project-card glass hover-fx">
+                    <div class="project-img-container">
+                        <div class="project-placeholder">Hardware</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Fire Fighting Robot</h3>
+                        <p>Developed autonomous system for fire detection. Built functional hardware prototype and won college technical fest.</p>
+                        <div class="tech-stack">
+                            <span>Robotics</span><span>Sensors</span>
+                        </div>
+                        <a href="https://github.com/sania1006" target="_blank" class="btn btn-sm">View Source</a>
+                    </div>
+                </article>
+                <!-- Project 5 -->
+                <article class="project-card glass hover-fx">
+                    <div class="project-img-container">
+                        <div class="project-placeholder">Safety</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Train Accident Prevention System</h3>
+                        <p>Designed safety system for obstacle detection and automated response. Focused on railway safety applications.</p>
+                        <div class="tech-stack">
+                            <span>IoT</span><span>Control Logic</span>
+                        </div>
+                        <a href="https://github.com/sania1006" target="_blank" class="btn btn-sm">View Source</a>
+                    </div>
+                </article>
+                <!-- Project 6 -->
+                <article class="project-card glass hover-fx">
+                    <div class="project-img-container">
+                        <div class="project-placeholder">Data</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Data Talk</h3>
+                        <p>An intuitive data query platform utilizing natural language processing to extract insights and generate automated reports from datasets.</p>
+                        <div class="tech-stack">
+                            <span>Python</span><span>Data Analytics</span>
+                        </div>
+                        <a href="https://github.com/sania1006" target="_blank" class="btn btn-sm">View Source</a>
+                    </div>
+                </article>
+                <!-- Project 7 -->
+                <article class="project-card glass hover-fx">
+                    <div class="project-img-container">
+                        <div class="project-placeholder">Vision</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Driver Drowsiness System</h3>
+                        <p>A real-time monitoring application using computer vision and facial landmarks to detect fatigue and ensure driver safety.</p>
+                        <div class="tech-stack">
+                            <span>Python</span><span>OpenCV</span>
+                        </div>
+                        <a href="https://github.com/sania1006/Driver_Drowsiness_System.git" target="_blank" class="btn btn-sm">View Source</a>
+                    </div>
+                </article>
+                <!-- Project 8 -->
+                <article class="project-card glass hover-fx">
+                    <div class="project-img-container">
+                        <div class="project-placeholder">DetectAI</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>DetectAI Super Champion</h3>
+                        <p>Advanced AI verification system featuring line-by-line analysis, fact-checking pipelines, and evidence retrieval for AI or human detection.</p>
+                        <div class="tech-stack">
+                            <span>Python</span><span>React</span><span>Groq</span>
+                        </div>
+                        <a href="https://github.com/sania1006/Text_Detection.git" target="_blank" class="btn btn-sm">View Source</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section-spacing">
+            <div class="section-heading">
+                <h2>Get in <span>Touch</span></h2>
+                <div class="underline"></div>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info glass">
+                    <h3>Let's Connect</h3>
+                    <p>I'm currently open for new opportunities or collaborations. Feel free to reach out!</p>
+                    <div class="info-item">
+                        <i class="icon">📞</i>
+                        <span>8389933259</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="icon">✉️</i>
+                        <span>saniaparveen1006@gmail.com</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="icon">📍</i>
+                        <span>Block A-8, Kalyani, Nadia, West Bengal</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="icon">💼</i>
+                        <a href="https://www.linkedin.com/in/sania-parveen-667437293" target="_blank" style="color:var(--text-main); text-decoration:none;">LinkedIn</a>
+                    </div>
+                </div>
+                <form id="contact-form" class="contact-form glass" novalidate>
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required placeholder="Your Name">
+                        <span class="error-msg" id="name-error">Please enter your name.</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+                        <span class="error-msg" id="email-error">Please enter a valid email.</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required
+                            placeholder="Your message here..."></textarea>
+                        <span class="error-msg" id="message-error">Please enter a message.</span>
+                    </div>
+                    <button type="submit" class="btn btn-primary submit-btn">Send Message</button>
+                    <div class="success-msg" id="success-msg">Message sent successfully!</div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Sania Parveen. All Rights Reserved.</p>
+        <div class="social-links">
+            <a href="https://github.com/sania1006" target="_blank" aria-label="GitHub">GitHub</a>
+            <a href="https://www.linkedin.com/in/sania-parveen-667437293" target="_blank" aria-label="LinkedIn">LinkedIn</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
